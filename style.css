@@ -1,7 +1,163 @@
-h1{
-    color:aquamarine;
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-p{
-    color: aqua;
-    font-size: xx-large;
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F8F3EB;
+    color: #654C37;
+    line-height: 1.8;
+}
+
+/* HEADER */
+.header {
+    background-color: #E6D5BE;
+    padding: 22px 8%;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(101, 76, 55, 0.10);
+}
+
+.header h2 {
+    color: #654C37;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+/* LETTER SECTION */
+.letter-section {
+    padding: 60px 20px;
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+    padding: 45px;
+    background-color: #EDE0CF;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(101, 76, 55, 0.10);
+}
+
+.letter h1 {
+    text-align: center;
+    color: #795C40;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.letter p {
+    margin-bottom: 20px;
+    font-size: 17px;
+    text-align: justify;
+}
+
+.letter .greeting {
+    font-weight: bold;
+}
+
+.letter .closing {
+    margin-top: 30px;
+    font-style: italic;
+}
+
+/* THINGS I LOVE SECTION */
+.love-section {
+    padding: 50px 8%;
+    text-align: center;
+    background-color: #EFE4D5;
+}
+
+.love-section h1 {
+    font-size: 32px;
+    color: #795C40;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    color: #80674F;
+    font-size: 16px;
+}
+
+/* LOVE CARDS */
+.love-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.love-card {
+    background-color: #F8F3EB;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(101, 76, 55, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.love-card:hover {
+    transform: translateY(-5px);
+}
+
+.love-card h3 {
+    color: #795C40;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.love-card p {
+    color: #654C37;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #654C37;
+    color: #F8F3EB;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer-small {
+    font-size: 13px;
+    margin-top: 5px;
+    opacity: 0.8;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .love-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .letter {
+        padding: 30px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .love-container {
+        grid-template-columns: 1fr;
+    }
+
+    .letter h1,
+    .love-section h1 {
+        font-size: 26px;
+    }
+
+    .letter p {
+        font-size: 15px;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
 }
